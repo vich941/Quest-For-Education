@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8516472640868781052
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7591315519703540153}
+  - component: {fileID: 5990093563655219496}
+  m_Layer: 0
+  m_Name: DialogueManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7591315519703540153
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8516472640868781052}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 474.05594, y: 154.36803, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5990093563655219496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8516472640868781052}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de480b4be2625724a9e31b34290d891e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueManager
+  dialogueBoxImage: {fileID: 1519179904052005193, guid: d8e0769a632a84d4cb4c495c9a5a0d7b, type: 3}
+  dialogueText: {fileID: 1155058945679575621, guid: 6eb3fc04de7effb4b91026e5337b11c2, type: 3}
+  nextButton: {fileID: 6317109036245247368, guid: 23d77cfe4f086b9449aec10bbd8f6b44, type: 3}
+  playButton: {fileID: 7610619823513725749, guid: 66e0d07f0e9907845b2f4e3afb147d91, type: 3}
+  sashaSprite: {fileID: 3422926876924745626, guid: 58ffcd0c89046bf4180dde3824a69788, type: 3}
+  foodSelectionPanel: {fileID: 8639233601780994673, guid: bcd1639445ece27408f50d598d303d18, type: 3}
+  dialogueLines:
+  - Hunger makes it hard for kids to focus on their studies and even play.Lets pick
+    some healthy foods so that these kids can grow strong and chase their dreams!

@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: a5600b8dd7f2a924f851fe4c10adb76c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - happyKidSprite: {fileID: -3539542919313423672, guid: ca0c8fbb47eb1964fa1d8fd435df0112, type: 3}
+  - sadKidSprite: {fileID: 5402645651234206825, guid: b00c816e62e0a7a4aa746129f05984b2, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: de480b4be2625724a9e31b34290d891e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - dialogueBoxImage: {fileID: 7510086026153479251, guid: 82e510791d7329449934de0e6f70fe8b, type: 3}
+  - dialogueText: {fileID: 1155058945679575621, guid: 6eb3fc04de7effb4b91026e5337b11c2, type: 3}
+  - nextButton: {fileID: 6317109036245247368, guid: 23d77cfe4f086b9449aec10bbd8f6b44, type: 3}
+  - playButton: {fileID: 7610619823513725749, guid: 66e0d07f0e9907845b2f4e3afb147d91, type: 3}
+  - sashaSprite: {fileID: 3422926876924745626, guid: 58ffcd0c89046bf4180dde3824a69788, type: 3}
+  - foodSelectionPanel: {fileID: 8639233601780994673, guid: bcd1639445ece27408f50d598d303d18, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

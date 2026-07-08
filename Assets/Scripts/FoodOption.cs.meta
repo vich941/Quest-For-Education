@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9a93c8cc6f4452e469a718454933181b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - feedbackIcon: {instanceID: 0}
+  - tickSprite: {fileID: 6265591339827861948, guid: 9ae98ef511b84184a8628dd4ec3de5b1, type: 3}
+  - crossSprite: {fileID: 4660838876666420762, guid: 96b147db32ca959449c98c6df831f0e8, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
